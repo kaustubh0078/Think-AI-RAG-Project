@@ -14,7 +14,7 @@ A RAG-based AI assistant built to help users learn Python programming and genera
 - **Frontend**: React, Vite, react-markdown, Vanilla CSS
 - **Vector DB**: Pinecone
 - **Embeddings**: `sentence-transformers/all-MiniLM-L6-v2`
-- **LLM**: Google Gemini (`gemini-3.1-pro`)
+- **LLM**: Google Gemini (`gemini-3.1-flash-lite`)
 
 ## Setup Instructions
 
