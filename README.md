@@ -3,7 +3,7 @@
 A RAG-based AI assistant built to help users learn Python programming and general software engineering concepts. The assistant uses the official Python 3.14 documentation and a custom programming textbook as its knowledge base, providing highly accurate, hallucination-free explanations.
 
 ## Features
-- **Accurate Explanations**: Uses Google Gemini 3.1 Pro to generate clear, intelligent answers.
+- **Accurate Explanations**: Uses Google Gemini 3.1 Flash Lite to generate clear, intelligent answers.
 - **Strict Groundedness**: Refuses to answer out-of-domain questions or hallucinate answers not present in the knowledge base.
 - **Custom Knowledge Base**: Ingests Python 3.14 tutorial texts and a custom textbook (covering Recursion, Design Patterns, Git, APIs, etc.), chunked with LangChain.
 - **Semantic Vector Search**: Pinecone Vector Database with local HuggingFace embeddings (`all-MiniLM-L6-v2`) for cost-effective retrieval.
