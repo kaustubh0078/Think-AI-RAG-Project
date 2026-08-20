@@ -1,0 +1,32 @@
+[
+    {
+        "question": "What is a list comprehension in Python?",
+        "expected_topic": "list comprehensions",
+        "type": "in-domain"
+    },
+    {
+        "question": "How do I define a function that takes variable keyword arguments?",
+        "expected_topic": "kwargs",
+        "type": "in-domain"
+    },
+    {
+        "question": "Explain the difference between a tuple and a list.",
+        "expected_topic": "tuples and lists",
+        "type": "in-domain"
+    },
+    {
+        "question": "What does the 'yield' keyword do?",
+        "expected_topic": "generators",
+        "type": "in-domain"
+    },
+    {
+        "question": "How can I bake a chocolate cake?",
+        "expected_topic": "out of domain rejection",
+        "type": "out-of-domain"
+    },
+    {
+        "question": "What is the capital of France?",
+        "expected_topic": "out of domain rejection",
+        "type": "out-of-domain"
+    }
+]

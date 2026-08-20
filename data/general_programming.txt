@@ -1,0 +1,74 @@
+========================================
+GENERAL PROGRAMMING CONCEPTS TEXTBOOK
+========================================
+
+Chapter 1: Recursion
+--------------------
+Recursion is a programming technique where a function calls itself in order to solve a problem. It is often used to break down complex problems into smaller, more manageable sub-problems. 
+
+A recursive function generally has two main parts:
+1. Base Case: The condition under which the function stops calling itself to prevent an infinite loop.
+2. Recursive Step: The part of the function where it calls itself with a modified parameter, moving closer to the base case.
+
+Example: Calculating a factorial (n!) is a classic use case for recursion.
+- Base case: factorial(1) = 1
+- Recursive step: factorial(n) = n * factorial(n-1)
+
+While recursion can make code elegant and easy to read, it can also lead to performance issues or a "RecursionError" (stack overflow) if the base case is never reached or if the recursion depth is too high.
+
+Chapter 2: Variables and Data Structures
+----------------------------------------
+Variables are containers for storing data values. In dynamically typed languages like Python, you do not need to declare the variable type explicitly.
+
+Data structures are specialized formats for organizing, processing, retrieving and storing data. Common data structures include Arrays (Lists), Dictionaries (Hash Maps), Sets, and Tuples.
+
+Chapter 3: Advanced AI Frameworks (LangGraph)
+---------------------------------------------
+LangGraph is a library and framework designed for building stateful, multi-actor applications with Large Language Models (LLMs). It is an extension of LangChain.
+
+Key concepts of LangGraph:
+- Nodes: Represent specific agents or functions that perform a task.
+- Edges: Define the control flow and how data moves from one node to another.
+- State: LangGraph maintains a shared state object that is updated by nodes as the graph executes, allowing for complex, multi-step workflows like iterative coding, reflection, or agentic conversations.
+
+LangGraph is particularly useful for creating AI agents that need to remember past interactions, correct their own mistakes, or collaborate with other agents.
+
+Chapter 4: Algorithms and Big O Notation
+----------------------------------------
+An algorithm is a step-by-step set of instructions designed to perform a specific task or solve a particular problem.
+Big O notation is a mathematical notation used in computer science to describe the performance or complexity of an algorithm, specifically how the execution time or space requirements grow as the input size grows.
+- O(1): Constant time (e.g., accessing an array index)
+- O(n): Linear time (e.g., iterating through a list)
+- O(n^2): Quadratic time (e.g., nested loops)
+
+Chapter 5: Software Design Patterns
+-----------------------------------
+Design patterns are typical solutions to common problems in software design. They are like pre-made blueprints that you can customize to solve a recurring design problem in your code.
+Common patterns:
+- Singleton: Ensures a class has only one instance and provides a global point of access to it.
+- Factory: Provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.
+- Observer: A subscription mechanism to notify multiple objects about any events that happen to the object they're observing.
+
+Chapter 6: RESTful APIs
+-----------------------
+API (Application Programming Interface) allows two software applications to communicate with each other. REST (Representational State Transfer) is a set of architectural constraints for creating web APIs.
+REST APIs use standard HTTP methods:
+- GET: Retrieve data
+- POST: Create new data
+- PUT/PATCH: Update existing data
+- DELETE: Remove data
+
+Chapter 7: Version Control (Git)
+--------------------------------
+Version control systems track changes to code over time. Git is a distributed version control system that allows multiple developers to work together.
+Key concepts:
+- Repository: The folder where your project files and their revision history are stored.
+- Commit: A snapshot of the repository at a specific point in time.
+- Branch: A parallel version of the repository used to develop features safely without affecting the main codebase.
+- Merge: Combining changes from one branch into another.
+
+Chapter 8: Databases (SQL vs NoSQL)
+-----------------------------------
+A database is an organized collection of structured information or data.
+- SQL (Relational) Databases: Store data in tables with predefined schemas. Examples include PostgreSQL, MySQL, and SQLite. They use SQL (Structured Query Language) for querying.
+- NoSQL (Non-Relational) Databases: Store data in flexible, schema-less formats like JSON documents, key-value pairs, or graphs. Examples include MongoDB, Redis, and Cassandra.
